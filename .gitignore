@@ -1,0 +1,8 @@
+cles_privees/
+*.jks
+*.keystore
+key.properties
+local.properties
+.gradle/
+build/
+app/build/
