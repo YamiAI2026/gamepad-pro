@@ -1,47 +1,52 @@
 Politique de confidentialité — GAMEPAD PRO
 
-Date de mise à jour : 11 décembre 2026
+Date de mise à jour : 12 décembre 2026
 
 1. Présentation
 
-GAMEPAD PRO est une application Android destinée à détecter les manettes de jeu et à permettre à l'utilisateur de configurer des associations entre les boutons de sa manette et des actions tactiles.
+GAMEPAD PRO est une application Android permettant de détecter les manettes de jeu et de configurer des associations entre les boutons de la manette et des actions tactiles.
 
 2. Données utilisées
 
-L'application utilise les informations techniques nécessaires à son fonctionnement :
+L'application utilise les informations nécessaires à son fonctionnement :
 
 - Les boutons de la manette détectés.
-- Les associations entre boutons et actions configurées par l'utilisateur.
-- Le dernier bouton détecté et son état (pressé ou relâché).
+- Les associations entre boutons et actions.
+- Les coordonnées tactiles X et Y configurées par l'utilisateur.
+- Le dernier bouton détecté.
 
 Ces informations sont enregistrées localement sur l'appareil dans les préférences privées de l'application.
 
 3. Service d'accessibilité
 
-GAMEPAD PRO utilise le service d'accessibilité Android pour deux fonctions :
+GAMEPAD PRO utilise le service d'accessibilité Android pour :
 
-- Détecter les événements des boutons de la manette en arrière-plan.
-- Effectuer des gestes tactiles lorsque cette fonctionnalité est utilisée.
+- Recevoir les événements des boutons de la manette en arrière-plan.
+- Effectuer des gestes tactiles aux coordonnées configurées par l'utilisateur.
 
-Le service est configuré pour ne pas récupérer le contenu des fenêtres ni lire le texte affiché à l'écran.
+Le service est configuré avec "canRetrieveWindowContent="false"", ce qui signifie qu'il ne demande pas l'accès au contenu des fenêtres.
 
-L'utilisateur doit activer lui-même ce service dans les paramètres Android.
+L'utilisateur doit activer lui-même le service dans les paramètres Android.
 
 4. Partage des données
 
-Dans le code actuellement examiné, les informations de configuration sont conservées localement. Aucun mécanisme d'envoi de ces informations vers un serveur n'a été identifié.
+Dans la version du code examinée, les informations de configuration sont enregistrées localement.
 
-L'application ne vend pas les données de configuration de l'utilisateur.
+Aucun mécanisme d'envoi de ces informations vers un serveur n'a été identifié dans les composants examinés.
+
+GAMEPAD PRO ne vend pas les informations de configuration de l'utilisateur.
 
 5. Conservation et suppression
 
-Les associations sont conservées sur l'appareil jusqu'à leur suppression par l'utilisateur ou jusqu'à la suppression des données de l'application.
+Les associations et coordonnées sont conservées sur l'appareil jusqu'à leur suppression par l'utilisateur ou jusqu'à la suppression des données de l'application.
 
-Le bouton « Effacer toutes les associations » permet de supprimer les associations enregistrées.
+Le bouton « Effacer toutes les associations » permet d'effacer les préférences enregistrées.
 
 6. Sécurité
 
-GAMEPAD PRO utilise les mécanismes de sécurité fournis par Android. L'utilisateur garde le contrôle de l'activation du service d'accessibilité.
+GAMEPAD PRO utilise les mécanismes de sécurité Android.
+
+L'utilisateur garde le contrôle de l'activation du service d'accessibilité et peut le désactiver dans les paramètres de son appareil.
 
 7. Contact
 
